@@ -143,7 +143,7 @@ cd reserva/functions
 npm install
 ```
 
-Si querés trabajar con las copias de la raíz de cada backend, instalá también en `usuarios/` y `reserva/`.
+Si quieres trabajar con las copias de la raíz de cada backend, instala también en `usuarios/` y `reserva/`.
 
 ## Configuración
 
@@ -155,7 +155,7 @@ Los tres `.firebaserc` apuntan al mismo proyecto por defecto:
 { "projects": { "default": "serverless-gt" } }
 ```
 
-Para usar otro proyecto, reemplazá `serverless-gt` por su ID o ejecutá `firebase use --add`.
+Para usar otro proyecto, reemplaza `serverless-gt` por su ID o ejecuta `firebase use --add`.
 
 ### Service account
 
@@ -209,7 +209,7 @@ cd reserva
 firebase emulators:start
 ```
 
-También podés emular solo funciones con el script `serve` de `*/functions/package.json`:
+También puedes emular solo funciones con el script `serve` de `*/functions/package.json`:
 
 ```bash
 cd usuarios/functions
